@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大家好，我是王聖智｜嘉義大學數位系</title>
+  <!-- 連結獨立的 CSS 檔案 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 頂部膠囊導覽列（參考截圖 3 風格，並保留四頁快速跳轉） -->
+  <header class="top-nav">
+    <a href="#page1" class="nav-pill-brand">王聖智</a>
+    <nav class="nav-pill-group">
+      <a href="#page1">首頁</a>
+      <a href="#page2">關於我</a>
+      <a href="#page3">興趣</a>
+      <a href="#page4">作品</a>
+    </nav>
+  </header>
+
+  <!-- 第 1 頁：基礎資料（左右雙欄：左側照片、右側姓名校系與標語） -->
+  <section id="page1" class="page-section split-layout">
+    <div class="split-media">
+      <!-- 照片放置處：你只需要把 src="..." 換成你的圖片網址或檔名即可 -->
+      <img id="myPhoto" src="https://drive.google.com/thumbnail?id=1HS1vkFwxqmoa1uH6vo7XrTP6JwcipIoE&sz=w1000" alt="王聖智的個人照片">
+    </div>
+
+    <div class="split-content">
+      <p class="greeting">大家好，我是</p>
+      <h1 class="name-title">王聖智</h1>
+      <p class="hero-tagline">國立嘉義大學<br>數位學習設計與管理學系</p>
+
+      <div class="pill-tags">
+        <span class="pill-tag">NCYU DEDM</span>
+        <span class="pill-tag">Web Design</span>
+        <span class="pill-tag">Presentation</span>
+      </div>
+
+      <div class="action-rows">
+        <div class="action-row">
+          <span>個人檔案與背景</span>
+          <button class="pill-action next-btn" data-target="page2">關於我 ↓</button>
+        </div>
+        <div class="action-row">
+          <span>日常喜好與探索</span>
+          <button class="pill-action next-btn" data-target="page3">關於興趣 ↓</button>
+        </div>
+        <div class="action-row">
+          <span>課程簡報與成果</span>
+          <button class="pill-action next-btn" data-target="page4">我的作品 ↓</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第 2 頁：關於我（參考截圖 2 風格：左側大標、右側膠囊標籤＋自介＋按鈕） -->
+  <section id="page2" class="page-section about-layout">
+    <div class="outline-banner" aria-hidden="true">WANG SHENG CHIH</div>
+
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="section-title">關於我</h2>
+        <p class="sub-meta">嘉義大學數位系</p>
+      </div>
+
+      <div class="about-right">
+        <div class="pill-tags">
+          <span class="pill-tag">HTML / CSS</span>
+          <span class="pill-tag">JavaScript</span>
+          <span class="pill-tag">Visual Design</span>
+          <span class="pill-tag">E-Learning</span>
+        </div>
+
+        <p class="card-text">
+          大家好，我是王聖智，目前就讀於<strong>國立嘉義大學數位學習設計與管理學系大四</strong>。歡迎來到我的個人網頁
+        </p>
+        <p class="card-text">
+          目前目標是努力準時畢業，請繼續往下看瞭解更多的我吧!
+        </p>
+
+        <button class="solid-pill-btn next-btn" data-target="page3">
+          <span>關於興趣</span>
+          <span class="arrow-down"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 第 3 頁：關於興趣（深色膠囊卡片＋底線清單） -->
+  <section id="page3" class="page-section interest-layout">
+    <div class="section-header-row">
+      <h2 class="section-title">關於興趣</h2>
+      <div class="pill-tags">
+        <span class="pill-tag">Hobbies</span>
+        <span class="pill-tag">Lifestyle</span>
+      </div>
+    </div>
+
+    <div class="interest-list">
+      <div class="interest-item">
+        <h3>01 / 烘焙</h3>
+        <p>喜歡動手做一些餅乾和小蛋糕，未來可能也會從事相關產業。</p>
+      </div>
+      <div class="interest-item">
+        <h3>02 / 玩電腦遊戲</h3>
+        <p>各種遊戲都有玩過，可以說是一個宅男。</p>
+      </div>
+      <div class="interest-item">
+        <h3>03 / 看動漫</h3>
+        <p>從小開始看動漫，擁有豐富的資歷，接下來也會持續精進。動漫帶給我的不只有舒壓，其實也影響我的人生觀</p>
+      </div>
+      <div class="interest-item">
+        <h3>04 / 支持台灣本土樂團</h3>
+        <p>喜歡去各大音樂祭陶冶性情</p>
+      </div>
+    </div>
+
+    <div class="footer-action-bar">
+      <button class="solid-pill-btn next-btn" data-target="page4">
+        <span>我的作品</span>
+        <span class="arrow-down"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- 第 4 頁：作品（參考截圖 1 風格：左側圓角白卡展示簡報連結、右側深色索引） -->
+  <section id="page4" class="page-section work-layout">
+    <div class="work-grid">
+      <div class="work-card">
+        <h2 class="section-title dark-text">我的作品</h2>
+        <p class="work-desc">
+          這是我有關人力資源管理的作品
+        </p>
+
+        <div class="work-link-field">
+          <span>https://canva.link/yd33kia9xrc90ef</span>
+          <!-- 將 href 替換成你的簡報網址即可 -->
+          <a class="work-link-btn" href="https://docs.google.com/presentation/" target="_blank">
+            開啟簡報作品 ↗
+          </a>
+        </div>
+      </div>
+
+      <aside class="work-index">
+        <div class="index-badge">王聖智</div>
+
+        <div class="index-columns">
+          <div class="index-block">
+            <div class="index-heading">Sections</div>
+            <a href="#page1">基礎資料</a>
+            <a href="#page2">關於我</a>
+            <a href="#page3">關於興趣</a>
+            <a href="#page4">我的作品</a>
+          </div>
+
+          <div class="index-block">
+            <div class="index-heading">Info</div>
+            <span>嘉義大學數位系</span>
+            <span>Presentation Link</span>
+            <span>HTML / CSS / JS</span>
+          </div>
+        </div>
+
+        <button class="outline-pill-btn next-btn" data-target="page1">
+          <span>回到頂部</span>
+          <span class="arrow-up"></span>
+        </button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 連結獨立的 JavaScript 檔案 -->
+  <script src="script.js"></script>
+</body>
+</html>
